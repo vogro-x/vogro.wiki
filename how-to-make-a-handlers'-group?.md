@@ -42,6 +42,9 @@ auto userGroup = server.makeGroup("/group", GroupGlobalMiddleWare);
 }
 ```
 `/group/get/` --> GroupGlobalMiddleWare --> TestHaandler1 --> TestHanlder2 --> TestHandler3
+
 `/group/post/` --> GroupGlobalMiddleWare --> PostHandler
+
 `/group/put/` --> GroupGlobalMiddleWare --> PutHandler
+
 `/group/delete/` --> GroupGlobalMiddleWare --> DeleteHandler
