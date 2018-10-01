@@ -1,3 +1,3 @@
 Welcome to the vogro wiki!
-+ [Quick Start](fff)
-+ [Handler regist](ggg)
++ [quick start](fff)
++ [how to register a handler？](ggg)
