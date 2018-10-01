@@ -1,5 +1,6 @@
 In interfaces such as `server.addRoute()`，`server.Get()`,`server.Post()`,`server.Put()`,`server.Delete()`, we need to describe the pattern of the URL requested by the user to match the corresponding handler and execute it.
 
+## static URL pattern
 We can declare a static URL pattern, which requires that the requested URL match exactly with the URL we declare to match successfully. The following are examples of static URL patterns:
 
 ``` 
@@ -12,5 +13,11 @@ For the above URL pattern, only `/hello/world/` or `/hello/world` will match suc
 ```
 That is to say, the URL pattern of the declaration or the URL of the request can be added a tail-slash or not. So for the above URL pattern,`/a/static/url/pattern` or `/a/static/url/pattern/` can match successfully.
 
-Whether there is a tail slash at the end of URL is not important.
-In `server.addRoute()` or `server.Get|Post|Put|Delete()` interface,
+## dynamic URL pattern
+In many cases, what we need is a dynamic URL pattern. such as the following:
+```
+/api/user/{name}/
+```
+```
+/api/user/{name}/id/{id}/
+```
