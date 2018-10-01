@@ -6,7 +6,6 @@ This part we will tell you how to get the URL parameters.
 server.addRoute("/username/{str:name}/", "GET", [](vogro::Context &ctx) {
     auto name = ctx.request->getPathParam("name");
     ctx.response->addBody(name);
-    ctx.response->addBody(key);
     return;
   });
 ```
