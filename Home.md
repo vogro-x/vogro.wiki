@@ -15,4 +15,3 @@ vogro: an excellent web framework, born for simplicity and high performance. It 
 + [how to write unit tests?](https://github.com/vogro-x/vogro/wiki/how-to-write-unit-tests%3F)
 + [how to set or get cookies?](https://github.com/vogro-x/vogro/wiki/how-to-set-or-get-cookies%3F)
 + [how to render templates?](https://github.com/vogro-x/vogro/wiki/how-to-render-templates%3F)
-+ []
