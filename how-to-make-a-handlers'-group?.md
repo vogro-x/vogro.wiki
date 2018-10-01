@@ -41,7 +41,7 @@ auto userGroup = server.makeGroup("/group", GroupGlobalMiddleWare);
     userGroup->Delete("/delete", DeleteHandler);
 }
 ```
-`/group/get/` --> GroupGlobalMiddleWare --> TestHaandler1 --> TestHanlder2 --> TestHandler3
+`/group/get/` --> GroupGlobalMiddleWare --> TestHandler1 --> TestHandler2 --> TestHandler3
 
 `/group/post/` --> GroupGlobalMiddleWare --> PostHandler
 
