@@ -1,4 +1,4 @@
-A middleware is a function, the function signature is `void Func(vogro::Context & ctx)`, `ctx.Next()` is to call the next handler/middleware in the handler/middleware array.
+A middleware is a function, the function signature is `void Func(vogro::Context & ctx)`, `ctx.Next()` calls the next handler/middleware in the handler/middleware array.
 
 The following is an simple example middleware:
 ``` C++
