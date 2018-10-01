@@ -21,3 +21,22 @@ In many cases, what we need is a dynamic URL pattern. such as the following:
 ```
 /api/user/{name}/id/{id}/
 ```
+In vogro, We support dynamic URL patterns. We can use the following syntax to declare it:
+```
+.../{flag:name}/.../{flag:name}/.../{name}/...
+```
+`flag` is a specific string, which indicates the type of the dynamic part.
+For now, we support two flags: `int`,`str`.
+`int` flag indicates that the dynamic part must be a number,`str` flag indicates that the dynamic part must be a string.
+The Flag part can be leave out, and the default flag is `int`.
+
+The following are examples of vogro dynamic URL patterns:
+```
+/user/{str:name}/
+```
+`/user/bob/`,`/user/linus/` can match successfully.
+
+```
+/comment/{str:title}/{int:id}/
+```
+`/comment/cc/112/`,`/comment/title/253/` can match successfully, but `/comment/title/12a/` cannot match successful.
