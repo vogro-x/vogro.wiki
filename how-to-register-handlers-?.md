@@ -1,1 +1,7 @@
-this is the page of how to register a handler.
+we have a lot of interfaces to help users to register handlers:
+``` C++
+
+
+
+
+```
