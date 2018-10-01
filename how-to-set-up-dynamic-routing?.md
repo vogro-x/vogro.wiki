@@ -27,7 +27,7 @@ In vogro, We support dynamic URL patterns. We can use the following syntax to de
 ```
 `flag` is a specific string, which indicates the type of the dynamic part.
 For now, we support two flags: `int`,`str`.
-`int` flag indicates that the dynamic part must be a number,`str` flag indicates that the dynamic part must be a string.
+`int` flag indicates that all characters of the dynamic part must be composed of numeric characters,`str` flag indicates that the dynamic part must be a string.
 The Flag part can be leave out, and the default flag is `int`.
 
 The following are examples of vogro dynamic URL patterns:
