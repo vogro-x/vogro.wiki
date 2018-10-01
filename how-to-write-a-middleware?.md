@@ -9,7 +9,7 @@ void TestMiddleWare1(vogro::Context& ctx) {
 ```
 
 If you need to pass information between middlewares，you can use `ctx.setValue()`,`ctx.getValue()`. the following is an example:
-```
+``` C++
 void TestMiddleWare1(vogro::Context& ctx) {
     std::cout << "hello from middleware1" << std::endl;
     ctx.setValue("key","value from middleware1");
